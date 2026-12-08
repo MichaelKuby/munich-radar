@@ -1,6 +1,144 @@
 {
-  "updated": "2026-12-08T12:00:00+01:00",
-  "weekend": [],
-  "ahead": [],
+  "updated": "2026-12-08T18:00:00+01:00",
+  "weekend": [
+    {
+      "name": "Mondscheinexpress",
+      "when": "Fri 17:00, Sat–Sun 13:00–22:00",
+      "where": "Bahnwärter Thiel, Schlachthof",
+      "hook": "Free open-air winter festival",
+      "free": true,
+      "url": "https://www.in-muenchen.de/events/mondscheinexpress-winterfestival-am-bahnwarter-thiel.html",
+      "details": "Bahnwärter Thiel's winter festival: artist studios and craft workshops along a promenade, fire pits, heated tents, organic Glühwein and daily concerts on a small market-square stage. Closest thing to a neighbourhood open-air festival in December. Free entry, runs until 23 Dec.",
+      "price": "free",
+      "address": "Tumblingerstraße 45 (U Poccistraße)"
+    },
+    {
+      "name": "11 Years Escon Weekender",
+      "when": "Fri 11.12 from 22:00 (Fri–Sun)",
+      "where": "lieberscholli, Laim",
+      "hook": "Local collective's anniversary weekender",
+      "free": false,
+      "url": "https://ra.co/events/2585176",
+      "details": "Munich collective Escon turns 11 with a weekender at lieberscholli, a special occasion rather than a routine night. Friday's bill includes Frida Darko, Nina Hepburn, Kerry Gold, Roman Adam and Zwie:Tech among nine acts. Early-bird weekend tickets were listed from €30.",
+      "price": "weekend ticket from €30 (early bird)",
+      "address": "Landsberger Straße 212"
+    },
+    {
+      "name": "Tollwood Winterfestival",
+      "when": "Sat–Sun from 11:00",
+      "where": "Theresienwiese",
+      "hook": "Once-a-year tradition, free entry",
+      "free": true,
+      "url": "https://www.muenchen.de/veranstaltungen/tollwood-winterfestival-2026",
+      "details": "The big alternative winter festival: Market of Ideas, food tents and the Hexenkessel stage, with about 90% of its 416 events free. It's big, but it's the one Munich winter tradition with a counter-culture streak. Runs until 23 Dec; some shows need tickets.",
+      "price": "free entry (some events ticketed)",
+      "address": "Theresienwiese (U4/U5 Theresienwiese)"
+    },
+    {
+      "name": "Rote Sonne x Sachsentrance",
+      "when": "Sat 12.12 23:00",
+      "where": "Rote Sonne",
+      "hook": "Guest crew showcase, not a routine night",
+      "free": false,
+      "url": "https://ra.co/events/2598218",
+      "details": "Rote Sonne hosts the Sachsentrance crew with GI.O, Maryline K and MBREKK. A collective takeover, so a step above the usual weekend booking. Price not verified; check RA.",
+      "address": "Maximiliansplatz 5"
+    },
+    {
+      "name": "SUSTAIN! w/ GEST",
+      "when": "Fri 11.12 23:00",
+      "where": "Rote Sonne",
+      "hook": "UK guest at Munich's best club",
+      "free": false,
+      "url": "https://ra.co/events/2598217",
+      "details": "SUSTAIN! club night with GEST from the UK as the only billed DJ, which usually means a long set. Price not verified; check RA.",
+      "address": "Maximiliansplatz 5"
+    },
+    {
+      "name": "Winterwunderwerk",
+      "when": "Sat 11:00–22:00, Sun 11:00–20:00",
+      "where": "Werksviertel-Mitte",
+      "hook": "Free winter market in the Werksviertel",
+      "free": true,
+      "url": "https://www.1000thingsmagazine.com/?p=2174939",
+      "details": "A winter market in the Werksviertel's industrial setting, a less touristy alternative to the city-centre Christkindlmärkte. Free entry, runs until 20 Dec.",
+      "price": "free",
+      "address": "Atelierstraße 1"
+    },
+    {
+      "name": "Intimspray + Blutjungs",
+      "when": "Sat 12.12 20:30",
+      "where": "Glockenbachwerkstatt",
+      "hook": "Small-room local double bill",
+      "free": false,
+      "url": "https://www.in-muenchen.de/locations/glockenbachwerkstatt.html",
+      "details": "Double bill in the Glockenbachwerkstatt's small hall, one of your listed venues. The alternative on Friday is folk singer David Lübke (20:30, €20–24).",
+      "price": "€13.52–15",
+      "address": "Blumenstraße 7"
+    },
+    {
+      "name": "Achterncrush",
+      "when": "Fri–Sun",
+      "where": "Kunstraum München",
+      "hook": "Off-space solo show, closes 23 Dec",
+      "free": true,
+      "url": "https://www.e-flux.com/announcements/6785241/exhibition-season-2026",
+      "details": "Eva Raschpichler's solo show closes Kunstraum München's 2026 season. A small non-profit art space, closer to the gallery-opening scene than the museums. Runs until 23 Dec."
+    }
+  ],
+  "ahead": [
+    {
+      "name": "yavaş habibi Jahresausklang",
+      "when": "Sat 19.12 16:00",
+      "where": "Glockenbachwerkstatt",
+      "hook": "DIY year-end jam, bonfire and DJs",
+      "free": false,
+      "url": "https://www.in-muenchen.de/?p=1124108",
+      "details": "The collective's year-end party: Street Food Market Orchestra jam session, then DJs on two floors playing everything from cumbia and dub to UK garage, post-punk and EBM. Courtyard bonfire, food, table tennis and an embroidery workshop round it out.",
+      "price": "€5–10",
+      "address": "Blumenstraße 7"
+    },
+    {
+      "name": "Dubaffection Vol 10",
+      "when": "Fri 18.12 20:00",
+      "where": "Glockenbachwerkstatt",
+      "hook": "Dub soundsystem night, 10th edition",
+      "free": false,
+      "url": "https://www.in-muenchen.de/locations/glockenbachwerkstatt.html",
+      "details": "The tenth Dubaffection, with Wends and Indra MC. A jubilee edition of a local series in a small room.",
+      "price": "€12–15",
+      "address": "Blumenstraße 7"
+    },
+    {
+      "name": "Homecoming",
+      "when": "Tue 22.12 18:00",
+      "where": "Rote Sonne",
+      "hook": "Munich scene's pre-Christmas reunion",
+      "free": false,
+      "url": "https://www.in-muenchen.de/?p=1120006",
+      "details": "First edition of a pre-Christmas gathering of Munich indie-pop and German-rap acts: BELLI, Cavallo, IVY LÉON, mat., 7.Stock and rubzz. Funded by Feierwerk's Munich Music Booster. Tickets via rausgegangen.de; price not verified.",
+      "address": "Maximiliansplatz 5"
+    },
+    {
+      "name": "Tekto Jahresabschlussparty",
+      "when": "Sat 19.12 21:30",
+      "where": "Komitee, Maxvorstadt",
+      "hook": "Free year-end party",
+      "free": true,
+      "url": "https://www.1000thingsmagazine.com/?p=2174939",
+      "details": "Tekto's free year-end party at Komitee. Low-key, free and local.",
+      "price": "free",
+      "address": "Gabelsbergerstraße 24"
+    },
+    {
+      "name": "Import Export Winterbasar",
+      "when": "Wed 09.12 from 16:00",
+      "where": "Import Export",
+      "hook": "Winter bazaar at a favourite venue",
+      "free": false,
+      "url": "https://ra.co/events/2600020",
+      "details": "Import Export's own winter bazaar, running from afternoon into the night. No lineup published; details and tickets on RA."
+    }
+  ],
   "farAhead": []
 }
